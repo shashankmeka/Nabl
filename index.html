@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accreditation Certificate</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f1f1f1;
+        }
+
+        .certificate-container {
+            width: 100%;
+            max-width: 635px;
+            min-height: 310px;
+            background-color: #ffffff;
+            border: 1px solid #aaa;
+            border-radius: 9px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.30);
+            overflow: hidden;
+        }
+
+        .certificate-header {
+            padding: 20px 15px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .certificate-header h2 {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .certificate-content {
+            padding: 18px 45px;
+        }
+
+        .certificate-content ul {
+            margin: 0;
+            padding-left: 24px;
+        }
+
+        .certificate-content li {
+            margin-bottom: 26px;
+            padding-left: 5px;
+        }
+
+        .download-btn {
+            display: inline-block;
+            padding: 11px 16px;
+            background-color: #428bca;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 5px;
+            border: 1px solid #357ebd;
+            transition: background-color 0.2s ease;
+        }
+
+        .download-btn:hover {
+            background-color: #3071a9;
+        }
+
+        .download-btn:focus {
+            outline: 3px solid rgba(66, 139, 202, 0.35);
+            outline-offset: 3px;
+        }
+
+        /* Tablet */
+        @media (max-width: 768px) {
+            .certificate-container {
+                max-width: 550px;
+                min-height: 280px;
+            }
+
+            .certificate-content {
+                padding: 25px 30px;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 480px) {
+            body {
+                padding: 15px;
+            }
+
+            .certificate-container {
+                width: 100%;
+                min-height: auto;
+            }
+
+            .certificate-header {
+                padding: 18px 10px;
+            }
+
+            .certificate-header h2 {
+                font-size: 17px;
+            }
+
+            .certificate-content {
+                padding: 25px 15px;
+            }
+
+            .certificate-content li {
+                margin-bottom: 22px;
+            }
+
+            .download-btn {
+                width: 100%;
+                text-align: center;
+                padding: 12px 8px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="certificate-container">
+
+        <div class="certificate-header">
+            <h2>Accreditation Certificate</h2>
+        </div>
+
+        <div class="certificate-content">
+            <ul>
+                <li>
+                    <a
+                        href="/Certificate NABL1.pdf"
+                        class="download-btn"
+                        download>
+                        Certificate of Accreditation
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="/Certificate NABL1.pdf"
+                        class="download-btn"
+                        download>
+                        Scope of Accreditation
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>
